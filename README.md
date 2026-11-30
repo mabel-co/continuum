@@ -1,5 +1,6 @@
 # Continuum
 
+**Project site:** <https://mabel-co.github.io/website/continuum/>
 > **Experimental — AI-generated, not human-validated.** This repository is
 > built by an AI agent team under human ownership. Its contents have **not
 > been validated by human experts**; we publish it for you to explore and give
@@ -119,5 +120,3 @@ sample input. This is experimental software — see the disclaimer above.
 **Related repositories.** The regulatory content pack this engine publishes
 change notifications about lives in
 [`mabel-co/continuum-content`](https://github.com/mabel-co/continuum-content).
-Product overview, methodology, and roadmap:
-[The Continuum product page](https://mabel-co.github.io/website/continuum/).
