@@ -49,7 +49,7 @@ Python packages, no third-party dependencies, Python 3.11+.
 ```bash
 git clone https://github.com/mabel-co/continuum.git
 cd continuum
-python -m unittest discover -s tests   # 77 tests, all stdlib
+python3 -m unittest discover -s tests   # 77 tests, all stdlib
 ```
 
 ### Publish a regulatory change notification
@@ -58,7 +58,7 @@ python -m unittest discover -s tests   # 77 tests, all stdlib
 event on an append-only, idempotent JSONL notification bus:
 
 ```bash
-python -m continuum_integration publish \
+python3 -m continuum_integration publish \
     --change-log examples/change-log.json \
     --base-dir ./meta
 cat ./meta/notifications/*.jsonl
@@ -75,7 +75,7 @@ error rates, latency percentiles, and alert-rule state, served over stdlib
 HTTP:
 
 ```bash
-MONITORING_PORT=8080 python -m continuum_monitoring
+MONITORING_PORT=8080 python3 -m continuum_monitoring
 # then open http://localhost:8080/dashboard  (also: /health)
 ```
 
@@ -91,8 +91,8 @@ changes against a durable state file, and appends change records for
 `continuum_integration` to publish:
 
 ```bash
-python -m regulatory_monitoring --data-dir ./data
-# or a single cadence: python -m regulatory_monitoring --cadence daily
+python3 -m regulatory_monitoring --data-dir ./data
+# or a single cadence: python3 -m regulatory_monitoring --cadence daily
 ```
 
 Sources live in `regulatory_monitoring/sources.json`; a run exits non-zero
