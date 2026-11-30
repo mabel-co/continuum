@@ -120,4 +120,4 @@ sample input. This is experimental software — see the disclaimer above.
 change notifications about lives in
 [`mabel-co/continuum-content`](https://github.com/mabel-co/continuum-content).
 Product overview, methodology, and roadmap:
-[Assurer — the Continuum product page](https://mabel-co.github.io/website/continuum/).
+[The Continuum product page](https://mabel-co.github.io/website/continuum/).
