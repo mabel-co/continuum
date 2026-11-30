@@ -1,6 +1,7 @@
 # Continuum
 
 **Project site:** <https://mabel-co.github.io/website/continuum/>
+
 > **Experimental — AI-generated, not human-validated.** This repository is
 > built by an AI agent team under human ownership. Its contents have **not
 > been validated by human experts**; we publish it for you to explore and give
